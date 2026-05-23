@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon's Lair — My Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ember-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#" class="logo">
+      <svg class="logo-icon" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 4c-2 8-8 12-14 14 4 2 8 6 10 12-6-2-12 0-16 6 6-2 12-2 18 2 4-8 10-12 18-14-6-2-10-6-12-12 2-6 6-10 10-12C32 16 38 12 38 4c-4 4-10 6-14 6s-10-2-14-6z" fill="currentColor"/>
+        <circle cx="18" cy="22" r="2" fill="var(--ember)"/>
+        <circle cx="30" cy="22" r="2" fill="var(--ember)"/>
+      </svg>
+      <span>Dragon's Lair</span>
+    </a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#powers">Powers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Welcome to the realm</p>
+        <h1>Forge Your Legend</h1>
+        <p class="hero-text">A modern sanctuary built in fire and scale — where code meets myth.</p>
+        <div class="hero-actions">
+          <button id="button" class="btn btn-primary">Awaken the Dragon</button>
+          <a href="#about" class="btn btn-ghost">Explore the Lair</a>
+        </div>
+        <p id="dragon-message" class="dragon-message" hidden></p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="dragon-art" viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="scaleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2a4a3a"/>
+              <stop offset="50%" stop-color="#1a3028"/>
+              <stop offset="100%" stop-color="#0f1f18"/>
+            </linearGradient>
+            <linearGradient id="fireGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="#ff4500"/>
+              <stop offset="40%" stop-color="#ff8c00"/>
+              <stop offset="100%" stop-color="#ffd700" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="4" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Body -->
+          <ellipse cx="200" cy="220" rx="120" ry="80" fill="url(#scaleGrad)"/>
+          <!-- Neck -->
+          <path d="M160 180 Q140 120 120 80 Q130 60 150 70 Q170 100 180 160 Z" fill="url(#scaleGrad)"/>
+          <!-- Head -->
+          <path d="M100 75 Q80 50 95 35 Q115 25 130 45 Q125 65 115 80 Q105 85 100 75 Z" fill="url(#scaleGrad)"/>
+          <!-- Snout horn -->
+          <path d="M95 40 L85 20 L100 38 Z" fill="#c9a227"/>
+          <!-- Eye -->
+          <ellipse cx="108" cy="58" rx="8" ry="10" fill="#0a0f0d"/>
+          <ellipse cx="110" cy="56" rx="4" ry="5" fill="#ff6b35" filter="url(#glow)"/>
+          <!-- Wing -->
+          <path d="M220 160 Q320 80 340 140 Q300 200 240 200 Q220 180 220 160 Z" fill="#1e3d32" opacity="0.9"/>
+          <path d="M230 170 Q300 120 310 150 Q270 190 235 185 Z" fill="#2a5a48" opacity="0.6"/>
+          <!-- Tail -->
+          <path d="M280 240 Q360 260 380 200 Q370 280 300 270 Q290 255 280 240 Z" fill="url(#scaleGrad)"/>
+          <!-- Fire breath -->
+          <g class="fire-breath">
+            <path d="M75 70 Q40 50 20 60 Q30 80 50 85 Q60 75 75 70 Z" fill="url(#fireGrad)" opacity="0.9"/>
+            <path d="M70 68 Q35 45 15 55 Q25 75 45 80 Q55 72 70 68 Z" fill="#ff6b35" opacity="0.5"/>
+          </g>
+          <!-- Claws -->
+          <path d="M140 290 L130 320 M155 295 L150 325 M170 292 L168 322" stroke="#c9a227" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="glow-ring"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About the Lair</h2>
+      <p class="section-lead">I built this website — a digital nest carved from HTML, CSS, and JavaScript.</p>
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-icon">🐉</span>
+          <h3>Ancient Craft</h3>
+          <p>Hand-forged pages with attention to every scale and shadow.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon">🔥</span>
+          <h3>Ember Glow</h3>
+          <p>Warm accents and living gradients that pulse like dragonfire.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon">⚔️</span>
+          <h3>Battle Ready</h3>
+          <p>Responsive layout that holds strong on any screen size.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="powers" class="section section-alt">
+      <h2>Dragon Powers</h2>
+      <ul class="power-list">
+        <li><strong>Flight</strong> — Smooth scroll navigation through the realm</li>
+        <li><strong>Breath</strong> — Interactive flames on command</li>
+        <li><strong>Hoard</strong> — Showcase your greatest creations</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Send a Scroll</h2>
+      <p class="section-lead">Ready to join the quest? Reach out from your tower.</p>
+      <a href="mailto:hello@example.com" class="btn btn-primary">Contact Me</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dragon's Lair — Forged in flame</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
